@@ -51,7 +51,7 @@
     "helmet": "^8.1.0",
     "jsonwebtoken": "^9.0.2",
     "morgan": "^1.12.1",
-    "nodemailer": "^10.0.9",
+    "nodemailer": "^10.6.2",
     "pg": "^8.16.3",
     "prisma": "^7.10.1",
     "ts-node": "^10.9.2",
@@ -63,5 +63,9 @@
   },
   "prisma": {
     "seed": "ts-node src/utils/seed.ts"
+  },
+  "overrides": {
+    "nodemailer": "^10.6.2",
+    "effect": "^3.22.1"
   }
 }
